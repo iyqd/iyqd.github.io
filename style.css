@@ -1,0 +1,13 @@
+h1 {
+}
+body .main {
+    max-width: 80ch;
+    margin: auto;
+    padding: 2ch;
+    color:rgb(192, 194, 227);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    background-color: black;
+}
